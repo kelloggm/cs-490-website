@@ -139,8 +139,7 @@ see it is not live:
 Your team can sign up for a slot ([signup sheet]({{ site.baseurl }}{% link todo.md %}) **coming soon**{: .label .label-yellow }).
 ```
 
-Currently six such links: the second, third and fourth project surveys in
-`surveys.md`, the reading question form and the demo signup sheet in `_modules/week-15.md`,
+Currently four such links: the fourth project survey in `surveys.md`, the reading question form and the demo signup sheet in `_modules/week-15.md`,
 and the signup sheet in `project-deliverable.md`. Replacing one means deleting the label along with the URL.
 
 **External course links** live in `aux_links:` in `_config.yml`, which renders them as

@@ -32,7 +32,7 @@ All implementation will take place in the TypeScript programming language, using
 | 11/6/26 | Second [team survey]({{ site.baseurl }}{% link surveys.md %}) | Let us know how you think the project is going. |
 | 11/13/26 | [Individual Contribution Report]({{ site.baseurl }}{% link contribution-report.md %}) | Show us, with evidence, what you personally have contributed so far. *Individually graded.* |
 | 11/20/26 | [Preliminary Demo 2]({{ site.baseurl }}{% link demos.md %}) | Demonstrate one user story to your project mentor and the instructor. |
-| 12/4/26 | Third [team survey]({{ site.baseurl }}{% link surveys.md %}) | Let us know how you think the project is going. |
+| 12/4/26 | Third [team survey]({{ site.baseurl }}{% link surveys.md %}) ([survey form](https://forms.gle/kPzgtXR5pA3Zfso5A)) | Let us know how you think the project is going. |
 | 12/9/26 | Project [Implementation and Documentation]({{ site.baseurl }}{% link project-deliverable.md %}) | Deliver your new feature, including design documentation and tests. This is the code freeze. |
 | 12/10/26--12/14/26 | Final Demo | You will demo your feature to the instructor in a private ten-minute slot, signed up for in advance, between December 10 and December 14. |
 | 12/15/26 | [Individual Reflection]({{ site.baseurl }}{% link project-deliverable.md %}) | Reflect on the project, your process, and your team. *Individually graded.* |
