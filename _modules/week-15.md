@@ -9,6 +9,10 @@ Dec 7
     **Your Choice reading**: none
 
 Dec 9
+: Review Session. Attendance is optional.
+  : **Mandatory reading**: none, but if you attend the review session you should come with questions; Dr Kellogg will not prepare anything.
+  
+Dec 9
  : **All group project [final deliverables](../projects/project-deliverable.html) due (code freeze)**{: .label .label-red } 
 
 Dec 10--14
