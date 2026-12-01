@@ -4,7 +4,7 @@ title: Week 15
 
 Dec 7
 : Software Engineer Panel
-  : **Mandatory reading**: none, but you must submit a question ([question form]({{ site.baseurl }}{% link todo.md %}) **coming soon**{: .label .label-yellow }) by December 6 AoE
+  : **Mandatory reading**: none, but you must submit a question ([question form](https://forms.gle/MuyRSXGcaNds2X17A)) by December 6 AoE
 
     **Your Choice reading**: none
 
