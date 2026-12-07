@@ -37,7 +37,7 @@ Accompanying the final team deliverable will be an *individual reflection*, whic
 #### Project Demo
 
 You will make a live (in-person) demo to the instructor between December 10 and December 14. Your demo must last for no longer than ten minutes.
-Your team can sign up for a slot ([signup sheet]({{ site.baseurl }}{% link todo.md %}) **coming soon**{: .label .label-yellow });
+Your team can sign up for a slot ([signup sheet](https://docs.google.com/spreadsheets/d/1rKPqhWnsAwQ8iDyYeKGIj_rlZcU0-bb1ytP4WHpMu_s/edit?usp=sharing));
 slots are available from December 10 through December 14.
 Make sure that at least one member of your team has a laptop that can access your deployed covey.town instance with them when you arrive for your
 demo. Because demos are short and often scheduled back-to-back, if your whole team is not present and ready to start your demo at the time that you've
