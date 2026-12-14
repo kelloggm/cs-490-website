@@ -139,7 +139,7 @@ see it is not live:
 Your team can sign up for a slot ([signup sheet]({{ site.baseurl }}{% link todo.md %}) **coming soon**{: .label .label-yellow }).
 ```
 
-Currently one such link: the fourth project survey in `surveys.md`.
+Currently there are no such links.
 Replacing one means deleting the label along with the URL.
 
 **External course links** live in `aux_links:` in `_config.yml`, which renders them as
@@ -190,8 +190,8 @@ Sep 21–Dec 9** (S0 Sep 21–Oct 2, S1 Oct 5–16, S2 Oct 19–30, S3 Nov 2–1
 S5 Nov 30–Dec 9). Preliminary plan Oct 7, revised plan Oct 21 (the Wizard-of-Oz demo deliberately falls
 between them, and is graded against the *preliminary* plan's user stories). Demos: deployment Oct 2,
 Wizard-of-Oz Oct 16, preliminary 1 (mentor only) Oct 30, preliminary 2 (mentor + instructor)
-Nov 20, final in December. Contribution report Nov 13. Team surveys Oct 9 / Nov 6 / Nov 25 /
-with the final reflection.
+Nov 20, final in December. Contribution report Nov 13. Team surveys Oct 9 / Nov 6 / Dec 4
+(a fourth, due with the final reflection, was cancelled).
 
 Honors students are placed on all-Honors teams and held to a higher project standard
 (more ambition, "no bugs in demos", scales to more concurrent users). That statement is
